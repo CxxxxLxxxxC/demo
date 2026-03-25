@@ -1,0 +1,68 @@
+# 项目模块索引与功能说明
+
+## 后端 (car-rental-backend)
+
+### com.carrental.common
+存放通用实体和返回结构，如 `Result`, `PageResult`, `BaseEntity` 等，用于统一接口响应和继承基础字段。
+
+### com.carrental.config
+配置类包，包括跨域配置、Jackson 序列化配置、MyBatisPlus配置、数据初始化等。
+
+### com.carrental.controller
+控制器层，处理 HTTP 请求，分为多个子包：
+- **admin/** 管理端接口，如用户、订单、车辆管理等。
+- 其它控制器类处理租车系统的业务操作。
+
+### com.carrental.dto
+数据传输对象，用于接收和返回请求的数据结构。
+
+### com.carrental.entity
+实体类对应数据库表。
+
+### com.carrental.exception
+自定义异常处理及全局异常拦截。
+
+### com.carrental.mapper
+MyBatis Mapper 接口，与数据库交互。
+
+### com.carrental.security
+安全相关，实现 JWT 验证、权限等。
+
+### com.carrental.service
+业务逻辑层，提供各种服务接口及实现。
+
+### com.carrental.util
+工具类，如 JWT 工具、其他辅助方法。
+
+### com.carrental.vo
+视图对象，用于前端显示数据。
+
+### CarRentalApplication.java
+Spring Boot 应用入口。
+
+## 前端 (car-rental-frontend)
+
+### src/api
+封装与后端交互的 HTTP 请求函数，按功能模块划分如用户、车辆、订单等。
+
+### src/layouts
+Vue 布局组件，包含管理员和用户两种布局。
+
+### src/router
+Vue Router 配置，定义路由规则。
+
+### src/stores
+Pinia 状态管理，如用户状态。
+
+### src/views
+页面组件：
+- 根目录下：公共页面（如首页、登录、注册、车辆列表/详情）。
+- **admin/** 管理后台相关页面（公告、车辆、订单、用户等）。
+- **user/** 普通用户页面（个人中心、我的订单、收藏等）。
+
+### public/images 和 静态资源
+存放图片和前端静态资源。
+
+---
+
+以上索引提供模块路径与核心功能描述，可根据需要进一步展开每个模块的详细说明或添加文件列表。
